@@ -2,13 +2,12 @@
 {
   "name": "bixby-ai",
   "version": "1.0.0",
-  "description": "My personal AI assistant",
   "type": "module",
-  "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node Server.js"
   },
   "dependencies": {
+    "@google/generative-ai": "^0.24.1",
     "dotenv": "^16.4.7",
     "express": "^5.1.0"
   }
